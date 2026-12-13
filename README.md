@@ -19,7 +19,7 @@ Try DocuMind AI: http://localhost:8501/
 
 Explore the generated project output in PDF format.
 
-📥 **[View Output (PDF)](./output/DocuMind-Output.pdf)**
+📥 **[View Output (PDF)](./output/output.pdf)**
 
 ## ✨ Features
 
