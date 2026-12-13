@@ -1,5 +1,5 @@
 <CodeBlock language="markdown" editable>
-# DocuMind AI
+DocuMind AI
 
 Document-Based Question Answering using RAG
 DocuMind AI is a Python application that answers questions
