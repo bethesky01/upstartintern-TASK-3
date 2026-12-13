@@ -13,13 +13,13 @@ Powered by Retrieval-Augmented Generation (RAG), the application retrieves relev
 
 ## 🚀 Live Demo
 
-**Try DocuMind AI:** [text](http://localhost:8501/)
+**Try DocuMind AI:**http://localhost:8501/
 
 ## 📄 Project Output
 
 Explore the generated project output in PDF format.
 
-📥 **[View / Download DocuMind AI Output (PDF)](output/Output.pdf)**
+📥 **[View / Download DocuMind AI Output (PDF)]output/Output.pdf**
 
 ## ✨ Features
 
