@@ -13,9 +13,13 @@ Powered by Retrieval-Augmented Generation (RAG), the application retrieves relev
 
 ## 🚀 Live Demo
 
-**Try DocuMind AI:** [Open Live Application](YOUR_DEPLOYED_APP_URL)
+**Try DocuMind AI:** [text](http://localhost:8501/)
 
-> Replace the placeholder with your deployed Streamlit application URL.
+## 📄 Project Output
+
+Explore the generated project output in PDF format.
+
+📥 **[View / Download DocuMind AI Output (PDF)](output/Output.pdf)**
 
 ## ✨ Features
 
