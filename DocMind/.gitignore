@@ -1,0 +1,20 @@
+<CodeBlock language="text" editable>
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+#Virtual environment
+venv/
+.venv/
+#Environment variables
+.env
+#Streamlit
+.streamlit/secrets.toml
+#IDE
+.vscode/
+#OS
+.DS_Store
+Thumbs.db
+#Temporary files
+*.log
+</CodeBlock>

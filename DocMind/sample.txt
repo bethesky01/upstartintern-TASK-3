@@ -1,0 +1,6 @@
+Artificial Intelligence is a branch of computer science.
+Machine Learning enables computers to learn from data.
+Deep Learning uses neural networks.
+NLP helps computers understand human language.
+RAG retrieves information from documents to generate grounded answers.
+Python is widely used in AI and automation.
